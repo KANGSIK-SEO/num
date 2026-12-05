@@ -1,0 +1,11 @@
+run_id,optimizer,init,peak_lr,warmup_steps,schedule,weight_decay,clip_norm,batch_size,epochs,seed,final_val_loss,final_val_acc,role
+lr0.0003,adamw,he,0.0003,90,cosine,0.01,1.0,32,20,11,0.8577,0.869,sweep
+lr0.001,adamw,he,0.001,90,cosine,0.01,1.0,32,20,11,0.2287,0.961,sweep
+lr0.003,adamw,he,0.003,90,cosine,0.01,1.0,32,20,11,0.1018,0.981,sweep
+lr0.01,adamw,he,0.01,90,cosine,0.01,1.0,32,20,11,0.0598,0.986,sweep
+lr0.03,adamw,he,0.03,90,cosine,0.01,1.0,32,20,11,0.0521,0.989,selected
+lr0.1,adamw,he,0.1,90,cosine,0.01,1.0,32,20,11,0.0557,0.986,sweep
+lr0.3,adamw,he,0.3,90,cosine,0.01,1.0,32,20,11,0.1821,0.967,sweep
+lr1.0,adamw,he,1.0,90,cosine,0.01,1.0,32,20,11,2.3063,0.078,sweep
+collapse,adamw,he,0.3,0,constant,0.01,0.0,32,20,11,1.5547,0.359,collapse
+fix_warmup,adamw,he,0.3,90,constant,0.01,0.0,32,20,11,1.1802,0.515,fix

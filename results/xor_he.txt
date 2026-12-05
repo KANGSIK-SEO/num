@@ -1,0 +1,6 @@
+epoch 0 loss 0.2589
+epoch 250 loss 0.0004
+epoch 500 loss 0.0001
+epoch 999 loss 0.0000
+predictions: [0.012, 0.996, 0.997, 0.002]
+final loss: 0.0000

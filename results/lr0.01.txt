@@ -1,0 +1,22 @@
+epoch 1 loss 2.1118 val loss 1.1201 val accuracy 0.847
+epoch 2 loss 0.5450 val loss 0.2563 val accuracy 0.950
+epoch 3 loss 0.1929 val loss 0.1453 val accuracy 0.964
+epoch 4 loss 0.1324 val loss 0.1232 val accuracy 0.972
+epoch 5 loss 0.1029 val loss 0.1087 val accuracy 0.969
+epoch 6 loss 0.0807 val loss 0.1062 val accuracy 0.969
+epoch 7 loss 0.0608 val loss 0.1077 val accuracy 0.961
+epoch 8 loss 0.0588 val loss 0.0894 val accuracy 0.967
+epoch 9 loss 0.0427 val loss 0.0822 val accuracy 0.975
+epoch 10 loss 0.0418 val loss 0.0892 val accuracy 0.969
+epoch 11 loss 0.0312 val loss 0.0665 val accuracy 0.983
+epoch 12 loss 0.0287 val loss 0.0712 val accuracy 0.981
+epoch 13 loss 0.0251 val loss 0.0600 val accuracy 0.983
+epoch 14 loss 0.0217 val loss 0.0629 val accuracy 0.983
+epoch 15 loss 0.0198 val loss 0.0564 val accuracy 0.989
+epoch 16 loss 0.0186 val loss 0.0586 val accuracy 0.986
+epoch 17 loss 0.0179 val loss 0.0584 val accuracy 0.986
+epoch 18 loss 0.0171 val loss 0.0607 val accuracy 0.986
+epoch 19 loss 0.0167 val loss 0.0597 val accuracy 0.986
+epoch 20 loss 0.0165 val loss 0.0598 val accuracy 0.986
+final val loss: 0.0598
+final val accuracy: 0.986
